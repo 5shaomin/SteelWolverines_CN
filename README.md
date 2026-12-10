@@ -1,0 +1,2 @@
+# SteelWolverines_CN
+SteelWolverines中文汉化补丁包
